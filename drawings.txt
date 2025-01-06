@@ -1,0 +1,5 @@
+# One drawing per line: YEAR TEXT
+# YEAR@COL pins the first week column (else centred). Font: A-Z 0-9 ! ? . - + < > space and ♥. About 50 columns fit in a year.
+# python draw.py preview  shows them all; publish pushes them all.
+2025 I ♥ ROCKNROLL
+2026@3 1337 FOREVER
